@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: sbt
-  version: "2.1.1"
+  version: "2.1.2"
 
 package:
   name: ${{ name|lower }}
@@ -13,7 +13,7 @@ source:
   # that requires... sbt. It is a package build by itself. Since it is a jar, this
   # should not matter as it is essentially noarch.
   url: https://github.com/sbt/sbt/releases/download/v${{ version }}/sbt-${{ version }}.tgz
-  sha256: 54f99416b027f201d881326075bf85f20680d8c3f2b09415584829e868b34999
+  sha256: e6e647d04c8308507080993b0f41bed7e6a2964a3fc3482feeb52514930a8c64
 
 build:
   number: 0
